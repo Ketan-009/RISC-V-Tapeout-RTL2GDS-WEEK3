@@ -238,12 +238,16 @@ GLS = Functional outputs.
   4) In2Out (input → output)
 - Special paths: Clock‑gating checks, recovery/removal (async set/reset), latch‑based timing (transparency, time‑borrowing).
 
+<img width="975" height="514" alt="image" src="https://github.com/user-attachments/assets/7ef195cb-ae44-4081-b82e-f17d3865f7f1" />
+
 ### Arrival, Required, Slack
 - Arrival Time (AT): actual time data reaches the endpoint along a path.
 - Required Time (RT): latest/earliest time data is allowed at the endpoint to meet constraints.
 - Slack = RT − AT
   - Setup (max) analysis: negative slack ⇒ data arrives too late.
   - Hold (min) analysis: negative slack ⇒ data changes too soon.
+
+<img width="975" height="493" alt="image" src="https://github.com/user-attachments/assets/574e0c3f-4655-4347-a8a6-1177585a1b0a" />
 
 ### Setup and Hold Checks (single‑cycle, same clock, quick intuition)
 - Setup (max path):
